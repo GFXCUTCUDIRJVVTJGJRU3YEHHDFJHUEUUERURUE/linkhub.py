@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "VK",
+    "url": "https://vk.com",
+    "notes": "VK social network",
+    "category": "Social",
+    "created": "2025-12-09T17:56:25.838028Z"
+  },
+  {
+    "id": 2,
+    "title": "Roblox",
+    "url": "https://roblox.com",
+    "notes": "Roblox platform",
+    "category": "Games",
+    "created": "2025-12-09T17:56:25.838036Z"
+  },
+  {
+    "id": 3,
+    "title": "SoundCloud",
+    "url": "https://soundcloud.com",
+    "notes": "Music streaming",
+    "category": "Music",
+    "created": "2025-12-09T17:56:25.838039Z"
+  },
+  {
+    "id": 4,
+    "title": "ChatGPT",
+    "url": "https://chatgpt.com",
+    "notes": "AI assistant",
+    "category": "AI",
+    "created": "2025-12-09T17:56:25.838040Z"
+  },
+  {
+    "id": 5,
+    "title": "DeepSeek",
+    "url": "https://deepseek.com",
+    "notes": "AI platform",
+    "category": "AI",
+    "created": "2025-12-09T17:56:25.838041Z"
+  }
+]
